@@ -1,0 +1,38 @@
+type: edu
+files:
+  - name: src/resources/application.conf
+    visible: true
+    learner_created: false
+  - name: src/tictactoeonline/Application.kt
+    visible: true
+    learner_created: false
+  - name: build.gradle
+    visible: true
+    learner_created: false
+  - name: test/TicTacToeOnlineTest.kt
+    visible: false
+    learner_created: false
+  - name: src/domain/models.kt
+    visible: true
+    learner_created: true
+  - name: src/domain/exceptions.kt
+    visible: true
+    learner_created: true
+  - name: src/api/Requests.kt
+    visible: true
+    learner_created: true
+  - name: src/api/Responses.kt
+    visible: true
+    learner_created: true
+  - name: src/api/Endpoints.kt
+    visible: true
+    learner_created: true
+  - name: src/domain/Game.kt
+    visible: true
+    learner_created: true
+feedback_link: https://hyperskill.org/projects/366/stages/2167/implement#comment
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Tue, 30 Sep 2025 19:43:59 UTC"
+record: 2

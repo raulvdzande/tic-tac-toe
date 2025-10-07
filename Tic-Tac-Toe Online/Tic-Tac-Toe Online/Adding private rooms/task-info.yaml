@@ -1,0 +1,104 @@
+type: edu
+files:
+  - name: src/resources/application.conf
+    visible: true
+    learner_created: false
+  - name: src/tictactoeonline/Application.kt
+    visible: true
+    learner_created: false
+  - name: build.gradle
+    visible: true
+    learner_created: false
+  - name: test/TicTacToeOnlineTest.kt
+    visible: false
+    learner_created: false
+  - name: src/tictactoeonline/models/auth/SigningRequest.kt
+    visible: true
+    learner_created: true
+  - name: src/api/Endpoints.kt
+    visible: true
+    learner_created: true
+  - name: src/tictactoeonline/routes/AuthorizationRouting.kt
+    visible: true
+    learner_created: true
+  - name: src/tictactoeonline/applogic/gamelogic/GameRoom.kt
+    visible: true
+    learner_created: true
+  - name: src/tictactoeonline/models/games/MoveStatus.kt
+    visible: true
+    learner_created: true
+  - name: src/tictactoeonline/applogic/authlogic/User.kt
+    visible: true
+    learner_created: true
+  - name: src/tictactoeonline/applogic/gamelogic/TicTacToeGame.kt
+    visible: true
+    learner_created: true
+  - name: src/tictactoeonline/models/games/GameRequest.kt
+    visible: true
+    learner_created: true
+  - name: src/domain/Game.kt
+    visible: true
+    learner_created: true
+  - name: src/tictactoeonline/models/games/GameMove.kt
+    visible: true
+    learner_created: true
+  - name: src/api/Requests.kt
+    visible: true
+    learner_created: true
+  - name: src/api/Responses.kt
+    visible: true
+    learner_created: true
+  - name: src/tictactoeonline/applogic/gamelogic/Cell.kt
+    visible: true
+    learner_created: true
+  - name: src/tictactoeonline/plugins/Routing.kt
+    visible: true
+    learner_created: true
+  - name: src/domain/models.kt
+    visible: true
+    learner_created: true
+  - name: src/tictactoeonline/applogic/gamelogic/Player.kt
+    visible: true
+    learner_created: true
+  - name: src/tictactoeonline/models/games/GameRoomResponse.kt
+    visible: true
+    learner_created: true
+  - name: src/tictactoeonline/applogic/gamelogic/CellData.kt
+    visible: true
+    learner_created: true
+  - name: src/domain/exceptions.kt
+    visible: true
+    learner_created: true
+  - name: src/tictactoeonline/models/games/GameStatus.kt
+    visible: true
+    learner_created: true
+  - name: src/tictactoeonline/applogic/authlogic/Signing.kt
+    visible: true
+    learner_created: true
+  - name: src/tictactoeonline/models/auth/SigninResponse.kt
+    visible: true
+    learner_created: true
+  - name: src/tictactoeonline/config/JWTConfig.kt
+    visible: true
+    learner_created: true
+  - name: src/tictactoeonline/models/games/GameResponse.kt
+    visible: true
+    learner_created: true
+  - name: src/tictactoeonline/models/auth/SignupResponse.kt
+    visible: true
+    learner_created: true
+  - name: src/tictactoeonline/routes/GameRouting.kt
+    visible: true
+    learner_created: true
+  - name: src/tictactoeonline/applogic/gamelogic/GameField.kt
+    visible: true
+    learner_created: true
+  - name: src/tictactoeonline/applogic/gamelogic/GameState.kt
+    visible: true
+    learner_created: true
+feedback_link: https://hyperskill.org/projects/366/stages/2169/implement#comment
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Thu, 02 Oct 2025 21:49:39 UTC"
+record: 4

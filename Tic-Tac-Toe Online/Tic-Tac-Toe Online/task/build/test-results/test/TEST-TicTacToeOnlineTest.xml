@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="TicTacToeOnlineTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2025-10-02T22:05:58" hostname="LAPTOP-RAUL" time="1.182">
+  <properties/>
+  <testcase name="start" classname="TicTacToeOnlineTest" time="1.182"/>
+  <system-out><![CDATA[?[1;31m
+Start test 1?[0m
+?[1;31m
+Start test 2?[0m
+?[0;34m00:05:58.929 [main] INFO ktor.test -- No ktor.deployment.watch patterns specified, automatic reload is not active.
+?[0m?[0;34m00:05:59.517 [main] INFO ktor.test -- Application started in 0.668 seconds.
+]]></system-out>
+  <system-err><![CDATA[SLF4J(I): Connected with provider of type [ch.qos.logback.classic.spi.LogbackServiceProvider]
+]]></system-err>
+</testsuite>
